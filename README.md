@@ -1,11 +1,25 @@
-## Ejecución Docker
-Ejecutar Docker, cd a root y en terminal "docker compose up"<br>
-Acceso a jupyter notebook: http://127.0.0.1:3011  -> token: sparklab<br>
+## Docker Execution
 
-## Ejecución lstm
-Instalacion:<br>
-   python -m pip install --upgrade pip<br>
-   python -m pip install -r requirements.txt<br>
+Start Docker, navigate to the project's root directory, and run:
 
-## Ejecución rapidminer
-Seleccionar la carpeta rapidminer como raiz del repositorio, en RapidMiner
+```bash
+docker compose up
+```
+
+Access the Jupyter Notebook at:
+
+- **URL:** http://127.0.0.1:3011
+- **Token:** `sparklab`
+
+## LSTM Execution
+
+Install the required dependencies:
+
+```bash
+python -m pip install --upgrade pip
+python -m pip install -r requirements.txt
+```
+
+## RapidMiner Execution
+
+Open RapidMiner and set the `rapidminer` folder as the root directory of the repository.
